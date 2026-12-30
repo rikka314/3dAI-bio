@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="380" viewBox="0 0 1280 380" role="img" aria-label="Bio3D · 人体解剖与植物结构">
+  <title>Bio3D · 人体解剖与植物结构</title>
+  <desc>一枚打开的叶绿体露出多组堆叠的类囊体，呈现从整体到内部的观察方式。</desc>
+  <defs>
+    <linearGradient id="sea" x2="1" y2=".24"><stop stop-color="#052737"/><stop offset="1" stop-color="#124746"/></linearGradient>
+    <linearGradient id="shell" x2=".4" y2="1"><stop stop-color="#b1fb98"/><stop offset=".44" stop-color="#42dba9"/><stop offset="1" stop-color="#20a898"/></linearGradient>
+    <radialGradient id="sun"><stop stop-color="#94fb8f" stop-opacity=".24"/><stop offset="1" stop-color="#7cff97" stop-opacity="0"/></radialGradient>
+    <pattern id="pollen" width="121" height="93" patternUnits="userSpaceOnUse">
+      <circle cx="23" cy="46" r="2" fill="#b0e4bf"/><circle cx="73" cy="28" r="1.4" fill="#bafbe2"/><circle cx="103" cy="65" r="1" fill="#defebb"/>
+    </pattern>
+    <style>@media(prefers-reduced-motion:reduce){.pulse{display:none}}</style>
+  </defs>
+  <rect width="1280" height="380" rx="24" fill="url(#sea)"/>
+  <rect width="1280" height="380" rx="24" fill="url(#pollen)" opacity=".22"/>
+  <rect class="pulse" width="1280" height="380" fill="url(#sun)">
+    <animate attributeName="opacity" values=".32;.88;.32" dur="11s" repeatCount="indefinite"/>
+  </rect>
+  <g fill="none" stroke="#acf0d7" stroke-width="1.5" opacity=".18">
+    <path d="M536 380C778 286 643 43 867 0M593 380C796 318 744 87 939 0M682 380C896 333 820 127 1033 0M875 380C1123 289 1131 207 1280 149M1003 380Q1123 308 1280 263"/>
+  </g>
+  <g transform="translate(943 190)">
+    <g transform="rotate(-16)" stroke-linecap="round" stroke-linejoin="round">
+      <ellipse rx="228" ry="118" fill="url(#shell)" stroke="#c9ffad" stroke-width="5"/>
+      <ellipse cy="-14" rx="213" ry="96" fill="#175c52" stroke="#d3ffbe" stroke-width="3"/>
+      <ellipse cy="-14" rx="203" ry="86" fill="#0d423d" stroke="#7ddcb4" stroke-width="2"/>
+      <path d="M-144 8Q-62 25-12 1T135-3M-122-7Q-79-42 9-23T129-25" fill="none" stroke="#65d5a4" stroke-width="7"/>
+      <g fill="#329f68" stroke="#a3ed7e" stroke-width="3">
+        <ellipse cx="-118" cy="13" rx="44" ry="14"/><ellipse cx="-118" cy="2" rx="44" ry="14"/>
+        <ellipse cx="-118" cy="-9" rx="44" ry="14"/><ellipse cx="-118" cy="-20" rx="44" ry="14" fill="#beed74"/>
+        <ellipse cx="-5" cy="17" rx="47" ry="16"/><ellipse cx="-5" cy="4" rx="47" ry="16"/>
+        <ellipse cx="-5" cy="-9" rx="47" ry="16"/><ellipse cx="-5" cy="-22" rx="47" ry="16"/>
+        <ellipse cx="-5" cy="-35" rx="47" ry="16"/><ellipse cx="-5" cy="-48" rx="47" ry="16" fill="#d7f787"/>
+        <ellipse cx="115" cy="5" rx="41" ry="14"/><ellipse cx="115" cy="-6" rx="41" ry="14"/>
+        <ellipse cx="115" cy="-17" rx="41" ry="14"/><ellipse cx="115" cy="-28" rx="41" ry="14" fill="#beed74"/>
+      </g>
+      <g fill="#d5f99c"><circle cx="-67" cy="-57" r="4"/><circle cx="63" cy="26" r="6"/><circle cx="81" cy="16" r="3"/><circle cx="-75" cy="34" r="5"/></g>
+      <ellipse class="pulse" cx="-5" cy="-48" rx="47" ry="16" fill="#fbffe2"><animate attributeName="opacity" values="0;.7;0" dur="4.5s" repeatCount="indefinite"/></ellipse>
+    </g>
+  </g>
+  <text x="76" y="198" font-family="Arial,Helvetica,sans-serif" font-size="135" font-weight="700" letter-spacing="-3" fill="#f2fff5">Bio<tspan fill="#b8f48c">3D</tspan></text>
+  <text x="84" y="278" font-family="Microsoft YaHei,PingFang SC,Noto Sans CJK SC,sans-serif" font-size="40" fill="#c3f1df" letter-spacing="6">人体解剖与植物结构</text>
+  <circle class="pulse" cx="506" cy="92" r="11" fill="none" stroke="#c9fa9a" stroke-width="2">
+    <animate attributeName="r" values="8;23" dur="4s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values=".7;0" dur="4s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="506" cy="92" r="5" fill="#c9fa9a"/>
+</svg>
